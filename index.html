@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VP Express Logistics</title>
+<meta name="claude:search" content="Company website for VP Express Logistics, a harbor drayage and container trucking company serving the Ports of Los Angeles and Long Beach. Shows services, a map of lanes, fleet photos, and a rate request form that writes an email. Royal blue, orange-red and white, with large truck photography.">
+<meta name="description" content="Harbor drayage from the Ports of Los Angeles and Long Beach to California, Nevada, Utah and Arizona. Dry and refrigerated containers, cross-docking and storage.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<style>
+:root{color-scheme:light;--blue:#0a3a86;--sea:#062a66;--orange:#ff3d0c;--burnt:#c92a00;--ink:#10203c;--concrete:#e8ebee;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.06;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(29px,3.6vw,46px)}
+h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:62ch}
+img{display:block;width:100%}
+a{color:inherit}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:700 17px Archivo,Arial,sans-serif;text-decoration:none;border:2px solid transparent;border-radius:3px;cursor:pointer}
+.go{background:var(--burnt);color:#fff}.go:hover{background:#a82300}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff}
+header .wrap{display:flex;align-items:center;gap:30px;height:80px}
+header img{width:112px;height:auto}
+nav{display:flex;gap:28px;margin-left:auto}
+nav a{text-decoration:none;font-weight:600;padding:10px 0}
+nav a:hover{color:var(--burnt)}
+.call{font-weight:800;font-stretch:112%;font-size:19px;text-decoration:none;color:var(--blue);white-space:nowrap;padding:10px 0}
+@media(max-width:820px){nav{display:none}.call{margin-left:auto}header .wrap{height:72px}header img{width:94px}}
+</style>
+<header><div class="wrap">
+  <a href="#top"><img src="images/logo.png" alt="VP Express Logistics home" width="428" height="260"></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#lanes">Where we run</a><a href="#fleet">Fleet</a><a href="#about">About</a><a href="#quote">Get a rate</a></nav>
+  <a class="call" href="tel:+13104384444">(310) 438-4444</a>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--blue);color:#fff;min-height:min(660px,calc(100vh - 80px));display:grid;align-items:center}
+.hero .pic{position:absolute;inset:0 0 0 43%;clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+.hero .pic img{height:100%;object-fit:cover;object-position:18% 60%}
+.hero .bar{position:absolute;inset:0 0 0 calc(43% - 16px);background:var(--orange);clip-path:polygon(calc(17% - 3px) 0,calc(17% + 16px) 0,18px 100%,0 100%)}
+.hero .say{position:relative;width:min(47%,560px);padding:64px 0}
+.hero h1{font-size:clamp(34px,4.1vw,56px)}
+.hero p{margin:24px 0 32px;font-size:19px;max-width:38ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.line{border-color:#fff;color:#fff}.line:hover{background:#fff;color:var(--blue)}
+@media(max-width:900px){.hero{display:block;min-height:0}.hero .pic{position:static;clip-path:none;height:62vw;max-height:420px;border-bottom:8px solid var(--orange)}.hero .bar{display:none}.hero .say{width:auto;padding:36px 0 48px}}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="bar"></div>
+  <div class="pic"><img src="images/hero.jpg" alt="White, teal and purple VP Express Kenworth pulling a red HMM container under a blue sky"></div>
+  <div class="wrap"><div class="say">
+    <h1>Harbor drayage from LA and Long Beach to your door</h1>
+    <p>We pull and deliver containers of any size, dry or refrigerated, across California, Nevada, Utah and Arizona.</p>
+    <div class="acts"><a class="btn go" href="#quote">Get a rate</a><a class="btn line" href="tel:+13104384444">Call (310) 438-4444</a></div>
+  </div></div>
+</section>
+
+<style>
+.moves{padding:88px 0 96px}
+.moves h2{max-width:18ch}
+.move{display:grid;grid-template-columns:minmax(0,15ch) minmax(0,1fr) minmax(0,15ch);gap:24px;align-items:center;margin-top:52px}
+.move b{font-stretch:125%;font-weight:800;font-size:clamp(20px,2.4vw,30px);line-height:1.1}
+.move b:last-of-type{text-align:right}
+.arrow{position:relative;height:74px;display:grid;align-items:center;padding:0 60px 0 24px;color:#fff;font-weight:600;background:var(--c);clip-path:polygon(0 0,calc(100% - 44px) 0,100% 50%,calc(100% - 44px) 100%,0 100%)}
+.move.back .arrow{padding:0 24px 0 60px;text-align:right;clip-path:polygon(44px 0,100% 0,100% 100%,44px 100%,0 50%)}
+.move.back{margin-top:24px}
+@media(max-width:760px){.moves{padding:60px 0}.move{grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}.arrow{grid-row:2;grid-column:1/-1;height:auto;min-height:84px}.move.back{margin-top:36px}}
+</style>
+<section class="moves"><div class="wrap">
+  <h2>We haul it both ways</h2>
+  <div class="move" style="--c:var(--burnt)"><b>Port terminal</b><div class="arrow">Imports: we pull your container and bring it to your dock</div><b>Your door</b></div>
+  <div class="move back" style="--c:var(--blue)"><b>Port terminal</b><div class="arrow">Exports and empties: we take it back to the terminal</div><b>Your door</b></div>
+</div></section>
+
+<style>
+.serv{background:var(--concrete)}
+.serv .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.serv .shot img{height:100%;min-height:340px;object-fit:cover;object-position:60% 50%}
+.serv .txt{padding:80px max(20px,calc((100vw - 1240px)/2)) 84px clamp(28px,5vw,76px)}
+.serv dl{margin:14px 0 0}
+.serv dt{font-stretch:125%;font-weight:800;font-size:21px;margin-top:28px;color:var(--blue)}
+.serv dd{margin:6px 0 0}
+@media(max-width:900px){.serv .grid{grid-template-columns:1fr}.serv .txt{padding:48px 20px 60px}.serv .shot img{min-height:0;height:64vw}}
+</style>
+<section class="serv" id="services"><div class="grid">
+  <div class="shot"><img src="images/dock.jpg" loading="lazy" alt="White VP Express Kenworth backing a Maersk container into a warehouse dock"></div>
+  <div class="txt">
+    <h2>What we do</h2>
+    <dl>
+      <dt>Harbor drayage</dt><dd>Containers from the Ports of Los Angeles and Long Beach to your door, your customer's door, or back to the terminal.</dd>
+      <dt>Dry and refrigerated containers</dt><dd>Any size container, dry or reefer.</dd>
+      <dt>Cross-docking</dt><dd>Freight comes off the container and goes back out on another truck.</dd>
+      <dt>Storage</dt><dd>Warehouse space for freight that isn't ready to deliver yet.</dd>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+.lanes{position:relative;background:var(--sea);color:#fff;overflow:hidden}
+.lanes .wrap{position:relative;z-index:1;min-height:780px;display:grid;align-items:center;pointer-events:none}
+.lanes .say{width:min(34%,400px);padding:72px 0}
+.lanes p{margin-top:20px}
+.lanes ul{list-style:none;padding:0;margin:28px 0 0;font-stretch:125%;font-weight:800;font-size:20px;line-height:1.8}
+.lanes svg{position:absolute;right:max(20px,calc((100vw - 1240px)/2));top:40px;height:calc(100% - 80px);width:58%}
+.st{fill:#1c5fc0;stroke:var(--sea);stroke-width:3;stroke-linejoin:round}
+.road{fill:none;stroke:#fff;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.stop{fill:#fff}.port{fill:var(--orange);stroke:#fff;stroke-width:3}
+.lanes text{fill:#fff;font:600 16px Archivo,Arial,sans-serif}.lanes .big{font-size:24px;font-weight:800;font-stretch:125%}
+@media(max-width:900px){.lanes .wrap{min-height:0}.lanes .say{width:auto;padding:60px 0 24px}.lanes svg{position:static;display:block;width:calc(100% - 32px);margin:0 16px 48px;height:auto}.lanes text{font-size:30px}.lanes .big{font-size:35px}.lanes .minor{display:none}}
+</style>
+<section class="lanes" id="lanes">
+  <div class="wrap"><div class="say">
+    <h2>Where we run</h2>
+    <p>Our drivers start minutes from the terminals, so less of your load's time is spent sitting in freeway traffic. That keeps rates down.</p>
+    <ul><li>California</li><li>Nevada</li><li>Utah</li><li>Arizona</li></ul>
+  </div></div>
+  <svg viewBox="0 0 850 740" preserveAspectRatio="xMaxYMid meet" role="img" aria-label="Map of routes from the Ports of LA and Long Beach across California, Nevada, Utah and Arizona"><path class="st" d="M21.8 6.8 L24.5 70.7 L10.9 112.9 L41.9 159.1 L47.3 214.2 L84.3 258.4 L89.8 279.5 L114.2 292.4 L125.1 340.0 L141.4 350.2 L144.2 374.0 L146.9 394.4 L177.9 428.4 L202.9 457.6 L214.9 472.6 L214.9 512.0 L224.7 520.2 L266.6 522.9 L289.4 532.4 L300.3 544.0 L322.0 548.8 L331.8 550.1 L337.8 561.7 L336.7 568.5 L348.2 569.2 L364.5 578.0 L381.9 593.0 L396.0 612.0 L398.8 629.0 L406.9 650.8 L537.5 637.8 L549.4 616.8 L537.5 591.6 L549.4 571.2 L552.2 550.8 L569.0 531.8 L557.6 520.2 L550.5 501.8 L542.4 482.8 L250.2 210.8 L250.2 6.8Z"/><path class="st" d="M250.2 6.8 L573.9 6.8 L573.9 408.0 L536.4 408.0 L538.6 428.4 L542.4 482.8 L250.2 210.8Z"/><path class="st" d="M573.9 6.8 L737.1 6.8 L737.1 74.8 L845.9 74.8 L845.9 346.8 L573.9 346.8Z"/><path class="st" d="M537.5 637.8 L549.4 616.8 L537.5 591.6 L549.4 571.2 L552.2 550.8 L569.0 531.8 L557.6 520.2 L550.5 501.8 L542.4 482.8 L538.6 428.4 L536.4 408.0 L573.9 408.0 L573.9 346.8 L845.9 346.8 L845.9 732.4 L736.0 732.4 L532.6 653.5Z"/><path class="road" d="M346.0 567.8 L348.2 549.4 L380.8 546.7 L389.0 527.0 L412.4 489.6 L464.0 464.4 L514.6 403.2 L572.8 360.4 L599.5 340.0 L627.8 300.6 L652.8 238.0 L693.6 163.2 L691.4 91.1"/><path class="road" d="M380.8 546.7 L429.8 556.2 L544.0 577.3 L681.6 588.2"/><path class="road" d="M346.0 567.8 L376.4 584.8 L393.9 605.2 L405.8 637.8"/><path class="road" d="M348.2 549.4 L310.1 489.6 L255.7 414.8 L195.8 319.6 L169.2 239.4 L233.9 187.0 L260.6 174.8"/><circle class="stop" cx="514.6" cy="403.2" r="7"/><text x="502.6" y="395.2" text-anchor="end">Las Vegas</text><circle class="stop" cx="681.6" cy="588.2" r="7"/><text x="681.6" y="616.2" text-anchor="middle">Phoenix</text><circle class="stop" cx="405.8" cy="637.8" r="7"/><text x="391.8" y="661.8" text-anchor="end">San Diego</text><circle class="stop" cx="169.2" cy="239.4" r="7"/><text x="183.2" y="263.4" text-anchor="start">Sacramento</text><circle class="stop" cx="260.6" cy="174.8" r="7"/><text x="272.6" y="180.8" text-anchor="start">Reno</text><circle class="stop" cx="691.4" cy="91.1" r="7"/><text x="691.4" y="77.1" text-anchor="middle">Salt Lake City</text><text class="big" x="125.1" y="122.4" text-anchor="middle">California</text><text class="big" x="408.0" y="102.0" text-anchor="middle">Nevada</text><text class="big" x="753.4" y="210.8" text-anchor="middle">Utah</text><text class="big" x="696.3" y="482.8" text-anchor="middle">Arizona</text><circle class="port" cx="346.0" cy="567.8" r="11"/><text x="326.0" y="575.8" text-anchor="end">Ports of LA and</text><text x="326.0" y="605.8" text-anchor="end">Long Beach</text></svg>
+</section>
+
+<style>
+.jet{position:relative;background:#fff;padding:88px 0 0}
+.jet .wrap{display:flex;flex-wrap:wrap;gap:16px 60px;justify-content:space-between;align-items:end;margin-bottom:40px}
+.jet h2{max-width:17ch}.jet p{max-width:40ch}
+.jet img{height:min(46vw,640px);object-fit:cover;object-position:50% 58%}
+@media(max-width:760px){.jet{padding-top:60px}.jet img{height:66vw}}
+</style>
+<section class="jet">
+  <div class="wrap"><h2>Sometimes the load is a jet car</h2><p>Have something that doesn't fit in a box? Call and tell us what it is, and we'll tell you if we can move it.</p></div>
+  <img src="images/jetcar.jpg" loading="lazy" alt="Red, white and blue jet car strapped to a drop-deck trailer at a loading dock">
+</section>
+
+<style>
+.fleet{padding:88px 0 96px}
+.fleet h2{margin-bottom:36px}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.wall figure{margin:0;display:flex;flex-direction:column}
+.wall img{flex:1;object-fit:cover;height:100%}
+.wall figcaption{padding:10px 0 14px;font-weight:600;font-size:15px;line-height:1.35}
+.a{grid-column:span 8;height:520px}.b{grid-column:span 4;height:520px}.c{grid-column:span 4;height:470px}.d{grid-column:span 8;height:470px}
+.a img,.b img,.c img,.d img{min-height:0}
+@media(max-width:760px){.fleet{padding:60px 0}.wall figure{grid-column:1/-1;height:auto}.wall img{height:auto;aspect-ratio:4/3;flex:none}.wall .tall img{aspect-ratio:4/5}}
+</style>
+<section class="fleet" id="fleet"><div class="wrap">
+  <h2>The trucks that show up</h2>
+  <div class="wall">
+    <figure class="a"><img src="images/pair.jpg" loading="lazy" alt="Two VP Express Kenworths parked side by side at a warehouse"><figcaption>Two of our Kenworths at a warehouse delivery</figcaption></figure>
+    <figure class="b tall"><img src="images/night.jpg" loading="lazy" alt="Red Kenworth under a crane lowering an OOCL container at night"><figcaption>Loading an OOCL container at the terminal, after dark</figcaption></figure>
+    <figure class="c tall"><img src="images/black.jpg" loading="lazy" style="object-position:40% 70%" alt="Black VP Express Kenworth, truck 02"><figcaption>Truck 02</figcaption></figure>
+    <figure class="d"><img src="images/terminal.jpg" loading="lazy" style="object-position:50% 72%" alt="Teal and white Kenworth at a port terminal beneath stacking cranes"><figcaption>In the truck lanes under the stacking cranes</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.about{position:relative;background:var(--blue);color:#fff}
+.about>img{height:min(48vw,620px);object-fit:cover;object-position:50% 62%}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 72px;padding:72px 0 88px}
+.about p+p{margin-top:18px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr;padding:48px 0 60px}.about>img{height:66vw}}
+</style>
+<section class="about" id="about">
+  <img src="images/three.jpg" loading="lazy" alt="Three VP Express trucks lined up in the desert at dusk">
+  <div class="wrap">
+    <h2>In business since 2013, and still small enough to pick up the phone</h2>
+    <div>
+      <p>VP Express Logistics opened in March 2013. We work minutes from the Ports of Los Angeles and Long Beach, with over 25 years of industry experience behind us. Call, email or text, and you reach someone who knows your load.</p>
+      <p>Ships don't arrive evenly, so we run a mix of company drivers and owner-operators. When a vessel discharges and everyone's containers come available at once, we can put more trucks on it.</p>
+      <p>Our drivers run 24 hours a day, six days a week.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.quote{padding:88px 0 96px;background:var(--concrete)}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px 84px}
+.quote .lead{margin:16px 0 32px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px;align-content:start}
+.full{grid-column:1/-1}
+input,select,textarea{font:400 16px Archivo,Arial,sans-serif;color:var(--ink);background:#fff;border:1.5px solid #77839a;border-radius:3px;min-height:48px;padding:10px 12px;width:100%}
+textarea{min-height:104px;resize:vertical}
+.made{margin-top:28px;padding:24px;background:#fff;border-top:6px solid var(--orange)}
+.made pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Archivo,Arial,sans-serif;margin:14px 0 18px}
+.plain{background:#fff;border-color:var(--blue);color:var(--blue)}
+.info h3{margin-bottom:6px}
+.info div+div{margin-top:30px}
+.info a{overflow-wrap:anywhere}
+.info .huge{font-stretch:125%;font-weight:800;font-size:clamp(24px,2.4vw,31px);color:var(--blue);text-decoration:none}
+@media(max-width:900px){.quote{padding:60px 0}.quote .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+</style>
+<section class="quote" id="quote"><div class="wrap">
+  <div>
+    <h2>Get a rate</h2>
+    <p class="lead">Fill in what you know. The button writes an email to our rates desk for you to send.</p>
+    <form id="rate">
+      <label>Your name<input id="name" autocomplete="name" required></label>
+      <label>Company<input id="company" autocomplete="organization"></label>
+      <label>Email<input id="email" type="email" autocomplete="email" required></label>
+      <label>Phone<input id="phone" type="tel" autocomplete="tel"></label>
+      <label>Type of move<select id="move"><option>Import: port to door</option><option>Export: door to port</option><option>Cross-dock or storage</option><option>Something else</option></select></label>
+      <label>Port<select id="port"><option>Los Angeles</option><option>Long Beach</option><option>Not sure yet</option></select></label>
+      <label>Container size<select id="size"><option>40 ft high cube</option><option>40 ft standard</option><option>20 ft</option><option>45 ft</option><option>Other</option></select></label>
+      <label>Dry or refrigerated<select id="kind"><option>Dry</option><option>Refrigerated</option></select></label>
+      <label>Number of containers<input id="count" type="number" min="1" value="1"></label>
+      <label>Weight in pounds<input id="weight" inputmode="numeric"></label>
+      <label class="full">Delivery or pickup city and ZIP<input id="place" required></label>
+      <label class="full">Anything else we should know<textarea id="notes" placeholder="Vessel arrival, last free day, appointment times, live unload or drop"></textarea></label>
+      <div class="full"><button class="btn go">Write my email</button></div>
+    </form>
+    <div class="made" id="made" hidden tabindex="-1">
+      <h3>Your email is ready to send</h3>
+      <p>If your mail app didn't open, copy this and send it to <b>rates@vpexp.com</b>.</p>
+      <pre id="body"></pre>
+      <div class="acts"><a class="btn go" id="open" href="mailto:rates@vpexp.com">Open in my mail app</a><button class="btn plain" id="copy" type="button">Copy the email</button></div>
+    </div>
+  </div>
+  <div class="info" id="contact">
+    <div><h3>Phone</h3><a class="huge" href="tel:+13104384444">(310) 438-4444</a></div>
+    <div><h3>Rates</h3><a href="mailto:rates@vpexp.com">rates@vpexp.com</a></div>
+    <div><h3>Dispatch</h3><a href="mailto:dispatch@vpexp.com">dispatch@vpexp.com</a></div>
+    <div><h3>Accounting</h3><a href="mailto:accountingdept@vpexp.com">accountingdept@vpexp.com</a></div>
+    <div><h3>Mailing address</h3>2785 Pacific Coast Hwy Ste E 450<br>Torrance, CA 90505<br>Mail only, no walk-in office</div>
+    <div><h3>Fax</h3>(323) 272-6129</div>
+  </div>
+</div></section>
+</main>
+
+<style>
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:center;padding:40px 0 48px;font-size:15px}
+footer img{width:150px;height:auto}
+footer .ids{font-weight:700;display:flex;flex-wrap:wrap;gap:6px 28px}
+footer small{font-size:14px;margin-left:auto}
+@media(max-width:760px){footer small{margin-left:0}}
+</style>
+<footer><div class="wrap">
+  <img src="images/logo.png" alt="VP Express Logistics" width="428" height="260">
+  <div class="ids"><span>USDOT 2386667</span><span>MC 820124</span><span>CA 455412</span></div>
+  <small>© <span id="yr">2026</span> VP Express Logistics LLC</small>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),f=$('rate');
+$('yr').textContent=new Date().getFullYear();
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=i=>$(i).value.trim();
+  const rows=[['Name','name'],['Company','company'],['Email','email'],['Phone','phone'],['Move','move'],['Port','port'],['Container','size'],['Type','kind'],['How many','count'],['Weight (lb)','weight'],['City and ZIP','place'],['Notes','notes']];
+  const text=rows.filter(r=>v(r[1])).map(r=>r[0]+': '+v(r[1])).join('\n');
+  $('body').textContent=text;
+  $('open').href='mailto:rates@vpexp.com?subject='+encodeURIComponent('Rate request: '+v('place'))+'&body='+encodeURIComponent(text.replace(/\n/g,'\r\n'));
+  $('made').hidden=false;$('copy').textContent='Copy the email';$('made').focus();
+  $('open').click();
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('body').textContent);$('copy').textContent='Copied'}
+  catch{getSelection().selectAllChildren($('body'));$('copy').textContent='Selected, now copy it'}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
